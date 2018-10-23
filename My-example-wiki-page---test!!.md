@@ -7,3 +7,5 @@ This is just a sample page!
 This is an ed
 
 [[/uploads/spin-up-docker.png]]
+
+another line
