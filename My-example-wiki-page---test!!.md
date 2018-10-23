@@ -6,4 +6,4 @@ This is just a sample page!
 
 This is an ed
 
-[[/uploads/spin up docker.png]]
+[[/uploads/spin-up-docker.png]]
